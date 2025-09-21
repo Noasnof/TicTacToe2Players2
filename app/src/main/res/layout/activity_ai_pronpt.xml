@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".AiPronptActivity">
+
+  <EditText
+      android:id="@+id/edqqueistion"
+      android:layout_width="match_parent"
+      android:layout_height="93dp"
+      android:hint="הכנס שאלה"></EditText>
+
+  <Button
+      android:id="@+id/btnbutton"
+      android:layout_width="match_parent"
+      android:layout_height="81dp"
+      android:text="BUTTON"
+      tools:layout_editor_absoluteX="16dp"
+      tools:layout_editor_absoluteY="80dp"></Button>
+
+  <TextView
+      android:id="@+id/tvquesition"
+      android:layout_width="match_parent"
+      android:layout_height="76dp"></TextView>
+
+</LinearLayout>

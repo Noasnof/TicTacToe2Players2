@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "554090138722",
+    "project_id": "tictactoe2players2",
+    "storage_bucket": "tictactoe2players2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:554090138722:android:a984138093d789a0c6153b",
+        "android_client_info": {
+          "package_name": "com.example.tictactoe2players"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTINucIU3l1P8CAhRBtFz_WHs3vazRr-w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
