@@ -44,5 +44,6 @@ public class GameActivity extends AppCompatActivity {
     public void setNewTouch(int line, int col) {
         Position position = new Position(line,col);
         fbModule.setPositionInFirebase(position);
+
     }
 }
